@@ -7,7 +7,7 @@ from books_module import (
 )
 
 
-# Тестовые данные из ДЗ, дополненные жанрами и продажами
+
 @pytest.fixture
 def sample_books():
     return pd.DataFrame({
@@ -20,7 +20,7 @@ def sample_books():
     })
 
 
-# Четыре исходных сценария из ДЗ
+
 def test_filter_books(sample_books):
     result = filter_books(sample_books, 100)
     assert len(result) == 2
